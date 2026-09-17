@@ -10,7 +10,7 @@
 
 
 # Introduction
-A tool to predict the age of horses based on dental images.
+A tool to predict the age of horses based on their dental images.
 
 # Equine dental aging
 ## Introduction
